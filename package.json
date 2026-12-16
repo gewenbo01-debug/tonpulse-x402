@@ -1,0 +1,27 @@
+{
+  "name": "tonpulse-x402",
+  "version": "1.0.0",
+  "description": "Zero-API-key TON DEX Ston.fi/DeDust swap quotes, Jetton mint/rug-pull audit, and wallet scam-token intelligence via x402 Base USDC & MCP.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "tonpulse-x402": "bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "ton",
+    "toncoin",
+    "stonfi",
+    "dedust",
+    "jetton-audit",
+    "ton-swap",
+    "mcp",
+    "x402",
+    "usdc",
+    "ai-agent"
+  ],
+  "license": "MIT"
+}
