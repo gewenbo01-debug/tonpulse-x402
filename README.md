@@ -1,4 +1,6 @@
 # TonPulse x402 · TON DEX Swap, Jetton Rug Audit & Wallet Intel
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-tonpulse-x402-2614b02c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-tonpulse-x402-2614b02c)
+
 
 Zero-API-key TON blockchain execution intelligence for AI trading agents and Telegram mini-app bots: live Ston.fi v1 + DeDust pool quotes, Jetton mint/admin rug-pull audits, and scam-jetton-filtered wallet snapshots via Base USDC x402 or Streamable HTTP MCP.
 
